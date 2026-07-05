@@ -1,0 +1,131 @@
+.dashboard-container {
+    padding: 40px;
+    min-height: 80vh;
+  }
+  
+  .dashboard-text {
+    color: #555;
+    margin-bottom: 30px;
+  }
+  
+  pre {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+  }
+
+  .dashboard-section {
+    margin-top: 40px;
+  }
+  
+  .overview-grid {
+    display: grid;
+  
+    grid-template-columns: repeat(4, 1fr);
+  
+    gap: 20px;
+  }
+
+  .table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    margin-bottom: 20px;
+  }
+  
+  .table-controls {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .table-controls input,
+  .table-controls select {
+    padding: 10px;
+  
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+  }
+  
+  .pagination {
+    margin-top: 24px;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .page-btn,
+  .pagination button {
+    background: white;
+    border: 1px solid #d1d5db;
+  
+    padding: 8px 14px;
+    border-radius: 8px;
+  
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .page-btn:hover,
+  .pagination button:hover:not(:disabled) {
+    background: #f3f4f6;
+  }
+  
+  .active-page {
+    background: #635bff;
+    color: white;
+    border-color: #635bff;
+  }
+  
+  .pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .entries-text {
+    margin-top: 16px;
+    color: #64748b;
+    font-size: 14px;
+  }
+
+  @media (max-width: 1024px) {
+
+    .overview-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .table-header {
+      flex-direction: column;
+  
+      align-items: flex-start;
+  
+      gap: 20px;
+    }
+  
+  }
+  
+  @media (max-width: 768px) {
+  
+    .dashboard-container {
+      padding: 20px;
+    }
+  
+    .overview-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .table-controls {
+      flex-direction: column;
+  
+      width: 100%;
+    }
+  
+    .table-controls input,
+    .table-controls select {
+      width: 100%;
+    }
+  
+  }

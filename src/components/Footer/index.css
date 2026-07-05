@@ -1,0 +1,16 @@
+.footer {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    margin-top: 50px;
+  }
+  
+  .footer-links {
+    margin: 15px 0;
+  }
+  
+  .footer-links a {
+    text-decoration: none;
+    color: #2563eb;
+    margin: 0 10px;
+  }

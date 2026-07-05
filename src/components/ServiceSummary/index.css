@@ -1,0 +1,22 @@
+.service-summary-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+  
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  
+  .summary-heading {
+    color: #64748b;
+    font-size: 14px;
+  }
+
+  @media (max-width: 768px) {
+
+    .service-summary-card {
+      grid-template-columns: 1fr 1fr;
+    }
+  
+  }

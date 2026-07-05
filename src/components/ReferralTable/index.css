@@ -1,0 +1,26 @@
+.referral-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .referral-table th,
+  .referral-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  .referral-table th {
+    background: #f8fafc;
+    color: #64748b;
+  }
+  
+  .table-link {
+    text-decoration: none;
+    color: #111827;
+    font-weight: 500;
+  }
+  
+  .table-link:hover {
+    color: #635bff;
+  }
